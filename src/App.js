@@ -1,22 +1,24 @@
-import logo from './logo.svg';
 import './App.css';
 
 function App() {
   return (
     <div className="App">
       <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
+        <h1>나의 첫 리액트 앱</h1>
+
+        <p>오픈소스 스튜디오 React 실습</p>
+
+        <button
+          onClick={() => alert("React 공부 화이팅!")}
+          style={{
+            padding: "10px 20px",
+            fontSize: "16px",
+            borderRadius: "8px",
+            cursor: "pointer"
+          }}
         >
-          Learn React
-        </a>
+          클릭해보세요
+        </button>
       </header>
     </div>
   );
